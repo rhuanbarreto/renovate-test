@@ -7,7 +7,7 @@ license = "MIT"
 
 [tool.poetry.dependencies]
 python = ">=3.15,<3.16"
-Flask = "^2.0.3"
+Flask = "^3.0.0"
 
 [tool.poetry.dev-dependencies]
 
